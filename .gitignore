@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated datasets
+dataset/raw/
+dataset/processed/
+
+# Generated feature CSV files
+features/*.csv
+
+# Kaggle / cache
+.kaggle/
+.cache/
+
+# Logs
+*.log
